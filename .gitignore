@@ -1,12 +1,12 @@
 # Host configs — keep only the template
-hosts/*
-!hosts/HOST_TEMPLATE.md
+client/hosts/*
+!client/hosts/HOST_TEMPLATE.md
 
 # SSHFS mount points
-mounts/
+client/mounts/
 
 # Audit log
-session.log
+client/session.log
 
 # Generated key metadata
 mounts/*/meta.json
